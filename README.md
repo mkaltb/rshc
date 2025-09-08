@@ -37,8 +37,8 @@ This process continues until **convergence**, after which final clusters are pro
 Clone the repository and install the required R packages:
 
 ```bash
-git clone https://github.com/your-username/robust-sparse-hclust.git
-cd robust-sparse-hclust
+git clone https://github.com/mkaltb/rshc.git
+cd rshc
 ```
 In R, install the dependencies:
 ```r
